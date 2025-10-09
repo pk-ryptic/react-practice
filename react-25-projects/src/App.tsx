@@ -1,5 +1,7 @@
 import './App.css'
-import Accordion from './components/accordion'
+import Accordionbc from './components/Accordianbc'
+import Accordion from './components/Accordion'
+import RandomColorGenerator from './components/RandomColorGenerator'
 
 
 function App() {
@@ -7,7 +9,9 @@ function App() {
   return (
     <>
       <div>
-        <Accordion/>
+        {/* <Accordion/>
+        <Accordionbc/> */}
+        <RandomColorGenerator/>
       </div>
     </>
   )
